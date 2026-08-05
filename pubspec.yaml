@@ -1,0 +1,29 @@
+name: ledger
+version: 1.0.0+1
+publish_to: none
+description: A catalog for what you own
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  http: ^1.1.0
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^3.5.5
+  printing: ^5.11.1
+  pdf: ^3.10.7
+  google_fonts: ^6.1.0
+  intl: ^0.19.0
+  path_provider: ^2.1.1
+  provider: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
